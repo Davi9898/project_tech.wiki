@@ -7,7 +7,7 @@
 
 ## Configuration
 * [Version Control]()
-* [Text Editor]()
+* [Text Editor](https://github.com/Davi9898/project_tech/wiki/Text-editor)
 * [Command Line]()
 * [Coding standards]()
 * [Linters]()
