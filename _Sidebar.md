@@ -1,7 +1,7 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Davi9898/project_tech/wiki/Ideas-&-Concept)
 * [Job Stories](https://github.com/Davi9898/project_tech/wiki/Job-stories)
-* [Requirements]()
+* [Requirements](https://github.com/Davi9898/project_tech/wiki/Requirements-list)
 * [Interface]()
 * [Design & Styling]()
 
