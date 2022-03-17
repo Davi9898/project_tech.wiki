@@ -13,9 +13,11 @@ Blue tints:
 ### Fonts
 
 Lato
+
 ![image](https://user-images.githubusercontent.com/76910947/158887945-f9f9f2d6-7dba-413f-a2c1-67f532bf3bb8.png)
 
 Press start 2p
+
 ![image](https://user-images.githubusercontent.com/76910947/158888007-5e50a0d5-f125-49e1-8526-1fee18d1dadd.png)
 
 ### Logo
