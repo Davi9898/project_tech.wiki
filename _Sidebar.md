@@ -14,7 +14,7 @@
 * [Deployment](https://github.com/Davi9898/project_tech/wiki/Deployment)
 ## Server-side
 * [Templating engine](https://github.com/Davi9898/project_tech/wiki/Templating-Engine)
-* [Database structure]()
+* [Database structure](https://github.com/Davi9898/project_tech/wiki/Database-structure)
 ## Client-side
 * [JavaScript concepts]()
 * [Component]()
