@@ -10,4 +10,4 @@
 
 ### Could have
 
-Within registration a option to choose preferred game.
+* Within registration a option to choose preferred game.
