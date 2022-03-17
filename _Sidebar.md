@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/Davi9898/project_tech/wiki/Job-stories)
 * [Requirements](https://github.com/Davi9898/project_tech/wiki/Requirements-list)
 * [Interface](https://github.com/Davi9898/project_tech/wiki/Interface)
-* [Design & Styling]()
+* [Design & Styling](https://github.com/Davi9898/project_tech/wiki/Design-&-Styling)
 
 ## Configuration
 * [Version Control]()
