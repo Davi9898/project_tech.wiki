@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/Davi9898/project_tech/wiki/Text-editor)
 * [Command Line](https://github.com/Davi9898/project_tech/wiki/Command-Line)
 * [Coding standards](https://github.com/Davi9898/project_tech/wiki/Coding-standards)
-* [Linters]()
+* [Linters](https://github.com/Davi9898/project_tech/wiki/Linters)
 * [Deployment](https://github.com/Davi9898/project_tech/wiki/Deployment)
 ## Server-side
 * [Templating engine]()
