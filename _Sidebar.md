@@ -13,7 +13,7 @@
 * [Linters](https://github.com/Davi9898/project_tech/wiki/Linters)
 * [Deployment](https://github.com/Davi9898/project_tech/wiki/Deployment)
 ## Server-side
-* [Templating engine]()
+* [Templating engine](https://github.com/Davi9898/project_tech/wiki/Templating-Engine)
 * [Database structure]()
 ## Client-side
 * [JavaScript concepts]()
