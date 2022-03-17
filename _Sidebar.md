@@ -22,4 +22,4 @@
 ## Meta 
 * [Feedback]()
 * [Progress]()
-* [Resources]()
+* [Resources](https://github.com/Davi9898/project_tech/wiki/Resources)
