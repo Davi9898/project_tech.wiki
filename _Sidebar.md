@@ -9,7 +9,7 @@
 * [Version Control](https://github.com/Davi9898/project_tech/wiki/Version-control)
 * [Text Editor](https://github.com/Davi9898/project_tech/wiki/Text-editor)
 * [Command Line](https://github.com/Davi9898/project_tech/wiki/Command-Line)
-* [Coding standards]()
+* [Coding standards](https://github.com/Davi9898/project_tech/wiki/Coding-standards)
 * [Linters]()
 * [Deployment]()
 ## Server-side
