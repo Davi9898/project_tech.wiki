@@ -18,3 +18,9 @@ Lato
 Press start 2p
 ![image](https://user-images.githubusercontent.com/76910947/158888007-5e50a0d5-f125-49e1-8526-1fee18d1dadd.png)
 
+### Logo
+
+The logo is 'Game matching' in a font called 'Single day'
+
+![image](https://user-images.githubusercontent.com/76910947/158888270-06259341-2de6-4919-b9e3-1100953bd96c.png)
+
