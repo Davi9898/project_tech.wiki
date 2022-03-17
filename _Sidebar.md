@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/Davi9898/project_tech/wiki/Design-&-Styling)
 
 ## Configuration
-* [Version Control]()
+* [Version Control](https://github.com/Davi9898/project_tech/wiki/Version-control)
 * [Text Editor](https://github.com/Davi9898/project_tech/wiki/Text-editor)
 * [Command Line]()
 * [Coding standards]()
