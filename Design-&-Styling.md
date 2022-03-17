@@ -1,0 +1,1 @@
+For the design i created a Background image in Figma. This image is blue #ABD7FF
