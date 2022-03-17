@@ -4,4 +4,4 @@
 * Als een gamer wil ik graag inloggen zodat ik in de app kan komen.
 * Als een gamer wil ik graag kunnen chatten zodat ik kan communiceren met mijn matches.
 
-Ik heb gekozen om de feature te maken waarmee gebruikers kunnen registreren en inloggen.
+Ik ga feature te maken waarmee gebruikers kunnen registreren en inloggen.
