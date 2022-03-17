@@ -16,7 +16,7 @@
 * [Templating engine](https://github.com/Davi9898/project_tech/wiki/Templating-Engine)
 * [Database structure](https://github.com/Davi9898/project_tech/wiki/Database-structure)
 ## Client-side
-* [JavaScript concepts]()
+* [JavaScript concepts](https://github.com/Davi9898/project_tech/wiki/Javascript-concepts)
 * [Component]()
 
 ## Meta 
