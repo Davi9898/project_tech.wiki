@@ -11,7 +11,7 @@
 * [Command Line](https://github.com/Davi9898/project_tech/wiki/Command-Line)
 * [Coding standards](https://github.com/Davi9898/project_tech/wiki/Coding-standards)
 * [Linters]()
-* [Deployment]()
+* [Deployment](https://github.com/Davi9898/project_tech/wiki/Deployment)
 ## Server-side
 * [Templating engine]()
 * [Database structure]()
