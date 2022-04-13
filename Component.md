@@ -71,6 +71,7 @@ const DomManipulatie = (data) => {
     }
 }
 ```
-I hope you enjoy this feature
+## Conclusion
+You should always try to implement progressive enhancement in your feature to increase the usability of your application.
 
-**For some reason I didn't get feedback on my last version of the application. Since then i've added an API and Progressive enhancement.**
+**For some reason I didn't get feedback on my last version of the application. **
