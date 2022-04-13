@@ -1,4 +1,4 @@
-**For some reason I didn't get feedback on my last version of the application. Since i've added an API and Progressive enhancement.**
+**For some reason I didn't get feedback on my last version of the application. Since then i've added an API and Progressive enhancement.**
 
 # Progressive Enhancement
 
