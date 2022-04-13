@@ -37,9 +37,37 @@ All forms also have a required attribute which give them a fallback feature. If 
             required
           />
 ```
-
-
+![image](https://user-images.githubusercontent.com/76910947/163263317-53b0d65d-15bf-438b-84b6-67677640916a.png)
 
 
 # API
-For the API i've chosen to im
+For the API i've chosen to implement the pokeapi API. Because i've made a gaming matching application I wanted to implement something with games. Each time when a user enters their dashboard. The dashboard will present a random pokemon to them. You might even learn some new ones!
+ 
+![image](https://user-images.githubusercontent.com/76910947/163263540-3f23c633-d010-401b-9905-8c2d0e8de731.png)
+
+I've fetched this API with Javascript to make it work:
+```
+const DataApi = {
+    url: 'https://pokeapi.co/api/v2/',
+    type: 'pokemon',
+    id: Math.floor(Math.random() * 700),
+}
+const {url, type, id} = DataApi
+const UrlApi = `${url}${type}/${id}`
+
+fetch(UrlApi)
+    .then( (data) => data.json())
+    .then( (pokemon) => DomManipulatie(pokemon) )
+
+const DomManipulatie = (data) => {
+    const html = `
+    <div class="name">${data.name}</div>
+    <img src=${data.sprites.front_default}>
+    `
+
+    if(document.querySelector('.pokemon')){
+        const pokemonDiv = document.querySelector('.pokemon')
+        pokemonDiv.innerHTML = html
+    }
+}
+```
