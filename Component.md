@@ -1,8 +1,6 @@
-**For some reason I didn't get feedback on my last version of the application. Since then i've added an API and Progressive enhancement.**
-
 # Progressive Enhancement
 
-I implemented progressive enhancement by implementing a check on the passwords if they are the same. An error will show when the passwords don't match during the register process. When javascript would get disabled for some reason the register progress would still work. The message would just not show up anymore.
+I implemented progressive enhancement by implementing a check on the passwords if they are the same. This gives a better client-side experience. An error will show when the passwords don't match during the register process. When javascript would get disabled for some reason the register progress would still work. The message would just not show up anymore.
 
 ```
 if(document.getElementById('password2')){
@@ -73,3 +71,5 @@ const DomManipulatie = (data) => {
     }
 }
 ```
+I hope you enjoy this feature
+**For some reason I didn't get feedback on my last version of the application. Since then i've added an API and Progressive enhancement.**
