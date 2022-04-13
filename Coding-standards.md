@@ -4,13 +4,13 @@ For your coding standards there are a few things you can try to implement:
 
 Standard headers for different modules
 
-Naming for variables
+* Naming for variables
 
-Indentation
+* Indentation
 
-Code should be well documented with comments
+* Code should be well documented with comments
 
-Break lengthy functions into small ones.
+* Break lengthy functions into small ones.
 
 ### Conclusion
 
