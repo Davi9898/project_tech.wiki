@@ -12,8 +12,25 @@ Standard headers for different modules
 
 * Break lengthy functions into small ones.
 
-### Conclusion
+### My code
 
-If you maintain these rules within your document its like to increase the efficiency of the software and the development time within a team. It will also help in detecting problems early on within the process of building. 
+For my code i've decided to always format my document with the VSCode plugin 'Prettier'. Personally I really like this code formatter and it does a really good job.
 
-For my own code i've decided to also use Prettier to Format my code. This works very well and keeps your identation clean.
+### CSS
+
+Throughout my CSS i've put comments down for the different sections in my CSS:
+![image](https://user-images.githubusercontent.com/76910947/163271959-f697534b-e855-443e-b5eb-82ca6cd7a6be.png)
+I've done this to make my CSS more unclutterd.
+
+### Order
+My css is always going from broad to more specific. I've also seperated the Hover states from the rest.
+
+### Variables
+
+I used a root for the color variables. This makes it easy to change colors on for example buttons.
+
+![image](https://user-images.githubusercontent.com/76910947/163272547-17c2da93-b829-4d4b-9003-4be6d0d3a924.png)
+
+I've always tried to use as many clear names for my variables.
+
+
