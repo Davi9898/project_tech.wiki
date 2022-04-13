@@ -15,3 +15,5 @@ Standard headers for different modules
 ### Conclusion
 
 If you maintain these rules within your document its like to increase the efficiency of the software and the development time within a team. It will also help in detecting problems early on within the process of building. 
+
+For my own code i've decided to also use Prettier to Format my code. This works very well and keeps your identation clean.
