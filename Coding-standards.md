@@ -10,7 +10,7 @@ Indentation
 
 Code should be well documented with comments
 
-Break lenthy functions into small ones.
+Break lengthy functions into small ones.
 
 ### Conclusion
 
