@@ -71,3 +71,6 @@ const DomManipulatie = (data) => {
     }
 }
 ```
+
+# Conclusion
+Since the last time I've added Javascript client-side to my application.
