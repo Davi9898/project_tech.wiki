@@ -72,4 +72,5 @@ const DomManipulatie = (data) => {
 }
 ```
 I hope you enjoy this feature
+
 **For some reason I didn't get feedback on my last version of the application. Since then i've added an API and Progressive enhancement.**
